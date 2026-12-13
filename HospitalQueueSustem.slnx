@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="HospitalQueueSustem/HospitalQueueSustem.vcxproj" />
+  <Project Path="HospitalQueueSustem/HospitalQueueSustem.vcxproj" Id="04885c90-f267-4c60-be46-9ac02856d48a" />
 </Solution>

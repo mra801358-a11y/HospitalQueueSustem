@@ -1,0 +1,23 @@
+TEST CASES
+==========
+No | Action                          | Input                    | Expected result
+---+---------------------------------+--------------------------+------------------------------------------
+1  | Add regular patient             | 1, Ali, 30, 3            | Patient added
+2  | Add duplicate ID                | 1                        | "This ID already exists!"
+3  | ID with letters                 | abc                      | Invalid input, asks again
+4  | Age out of range                | 200                      | Invalid input, asks again
+5  | Severity out of range           | 15                       | Invalid input, asks again
+6  | Empty name                      | (Enter)                  | Invalid input, asks again
+7  | Add emergency patients          | Sara sev 9, Omar sev 5   | Emergency queue order: Sara, Omar
+8  | Call next regular               | option 3                 | Serves first-added regular patient (FIFO)
+9  | Call next emergency             | option 4                 | Serves highest severity (Sara)
+10 | Call next on empty queue        | option 3 / 4             | "Queue is empty" / "No emergency cases"
+11 | Search by ID (exists)           | 2                        | Patient data printed
+12 | Search by ID (missing)          | 99                       | "Patient not found"
+13 | Search by name                  | Sara                     | Patient data printed
+14 | Patients before a patient       | ID of 2nd waiting        | 1 patient(s) before him
+15 | Patients before (not waiting)   | ID of treated patient    | "not waiting in any queue"
+16 | Update patient                  | ID + new valid data      | Patient updated
+17 | Delete patient                  | existing ID              | Patient deleted
+18 | Delete missing patient          | 99                       | "Patient not found"
+19 | Menu choice out of range        | 15                       | Invalid input, asks again
